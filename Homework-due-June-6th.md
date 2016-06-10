@@ -1,0 +1,8 @@
+Adding light sensors
+   the addition of light sensors to the robot has gone of without a problem, their placement made me think i would encounter some issues caused with overhanging wires but none seem to have occured
+     NEW CODE WITH LIGHT SENSORS:
+
+Sensors
+Both the ir sensor and the tilt sensors hold great interest to me as both can be applied to future projects. the ir sensor could help me solve a problem i have had for a while of how to create a cheap and easily made squib, a blood pack used in special effects, for film production and this might be the solution to the problem, as the tilt sensor would be perfect for interactive led sculptures. And although my readings didn't spark any questions about the sensors i want to use, I did start to wonder about the force sensitive resistors and the PIR sensors, specifically could a FSR be programmed to sense something pulling on it, or would several have to be linked up, and could several PIR sensors be linked throughout a room to create a rough 3d image of a figure?
+Motors
+After analyzing both these motors I have decided that they both have serious issues but also good reasons why they should be used, to start with the stepper motor's ability to be programmed to turn to specific angles makes it invaluable to robotics projects, however the fact that one motor takes up both sides of an h bridge as well as 4 digital ports on an arduino makes it too costly to use on anything except large scale projects, the servo motor to its credit fixes the problem of taking up to much space, and even allows the option of manual control of a motor though a POT, but its lack of ability to spin 360 degrees takes away a degree of usefulness, and also raises the question of why that isn't possible
