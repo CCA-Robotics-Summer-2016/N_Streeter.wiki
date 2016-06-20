@@ -17,4 +17,5 @@ Problems after start up:
      1. at least one of the batteries has died
      2. the distance sensor is not working correctly
      3. the wiring for one or both motors has stopped working
-after replacing the batteries the right motor started working as expected but the left one remained motionless, furthermore the right motor still only ran the reverse function of its code, this tells me that both the distance sensor and the motor need to be replaced
+-after replacing the batteries the right motor started working as expected but the left one remained motionless, furthermore the right motor still only ran the reverse function of its code, this tells me that both the distance sensor and the motor need to be replaced
+-after removing the left side motor and testing it directly on the battery it worked fine, meaning the the problem wasnt the motor itself but the connection to between the motor and the arduino, either in the h bridge or in the bread board itself, however the problem persisted 
